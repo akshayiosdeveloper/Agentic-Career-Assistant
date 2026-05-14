@@ -191,23 +191,7 @@ Save my email as test@gmail.com
 
 Example:
 
-- Live URL: https://your-app-link.com
-
----
-
-## 📸 Screenshots
-
-### 🖥️ Upload Resume UI
-
-(Add screenshot here)
-
-### 💬 Chat Interface
-
-(Add screenshot here)
-
-### 📊 RAG Response Example
-
-(Add screenshot here)
+- Live URL: https://www.youtube.com/watch?v=eZm7c8HX97Q
 
 ---
 
